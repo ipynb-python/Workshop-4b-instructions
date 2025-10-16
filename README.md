@@ -1,5 +1,9 @@
 # Python Week 4 Assessed Workshop
 
+Work in CodeSpaces. 
+
+If CodeSpaces does not load after 5 mins (like last week) open JupyterLab and add your answers to the below exercises in a single notebook.
+
 You may use the following cheat sheets if you need to look up any Python commands.
 
 https://github.com/phil-lewis-exe/PythonCheatSheets
