@@ -1,4 +1,4 @@
-# Python Week 3 Assessed Workshop
+# Python Week 4 Assessed Workshop
 
 You may use the following cheat sheets if you need to look up any Python commands.
 
@@ -13,112 +13,156 @@ You should not need to use any other websites.
 ## TASKS
 
 
-### Part 1: 
+### Part 1: While loops 
 
-Work in a code file called `workshop3b_part1.py` and start with the following code:
+*If you are working in CodeSpaces work in file **`4b_part1.py`***
 
-```python
-print("Part 1:")
-```
+The following code uses a `for` loop to generate 15 values in a sequence. 
 
-We are going to store some information about a pet dog called `gnasher`. 
-
-**i)** Complete the comment line to write your full name into the file
-
-**ii)** Write code to store set up the following variables using appropriate data types (i.e. do not store the numbers as strings):
-
-| variable name | stored data |
-|---------------|-------------|
-| dog           | gnasher     |
-| owner         | dennis      |
-| age_year      | 4           |
-| h_cm          | 51.2        |
-
-Using the variables write Python code to:
-
-**iii)** Display the name of the owner, in title case (first letter capitalised).
-
-**iv)** Display the name of the dog in upper case (all letters capitalised).
-
-**v)** Display the dogs height in inches (found by dividing its height in cm by 2.54)
-
-**vi)** Use an f-string to display the following message:
-
-`The dog called ______ is _______ years old.`
-
-Where the correct values are inserted in to the sentence usign the stored variables. You can leave the name in lowerr-case.
-
-Run the code file in the terminal using command:
-
-```
-python workshop3b_part1.py
-```
-
-It should produce exactly 5 lines of output, with first line `Part 1:`, followed by lines that show the output created from the instructions above.
-
-### Part 2: 
-
-Work in a code file called `workshop3b_part2.py`
-
-This should start with the following lines of code:
+Try the code out to see its output.
 
 ```python
-print("Part 2:")
-people = ['fred', 'greta', 'hetty' ]
+x = 2
+for i in range(15):
+    print(x)
+    x = x*2
 ```
 
-Add four lines of code that do the following:
+Rewrite the code using a while loop to generate the sequence terms, but that will stop looping once `x` is greater or equal to 2000.
 
-**i)** Write code to add another entry `sam` at the end of the list.
+(i.e. so the last value printed is the last one in the sequence that is below 2000).
 
-**ii)** Write code to print the list `people` to screen.
+The condition should work to stop the loop whatever value of `x` is set on the first line. 
 
-**iii)** Write code to display the length of the list.
+(If you try different values remember to change it back to `2` before submission).
 
-**iv)** Write code to display the second item in the list.
+---
 
-Run the code file using command. 
+### Part 2: If statements  
 
-```
-python workshop3b_part2.py
-```
+A company are writing software to run a bike hire company.
 
-It should produce exactly 4 lines of output, with first line `Part 2:`, followed by lines that show the output created from the instructions above.
-
-***
-
-### Part 3: 
-
-Work in a code file called `workshop3b_part3.py`
-
-This should start with the following lines of code:
+The software stores information on the customer in three variables as shown below:
 
 ```python
-print("Part 3:")
-values = [ 9, 33, 6, 21 ] 
+fullname = "A N Other"
+age = 23
+height_cm = 155
 ```
 
-Now add code lines to do the following. 
+**2. i** 
 
-**i)** Insert the value `12` at the start of the list and display the updated list using the `print()` function, to show it has been updated and now stores `[12, 9, 33, 6, 21]`.
+*If you are working in CodeSpaces work in file **`4b_part2_i.py`***
 
-**ii)** Use a `for` loop to run over the list and display the result of dividing each entry by 3. so that it displays the values 4, 3, 11, 2, 7 each on a separate line
+To rent a bike customers have to be 18 or over.
 
-Run the code file using command. 
+Start your file by copying in the code section that sets up the three customer variables.
+
+Write code that displays the message: 
 
 ```
-python workshop3b_part3.py
+checking age
 ```
 
-It should produce exactly 7 lines of output, with first line `Part 3:`, followed by lines that show the output created from the instructions above.
+Then write an `if` statement that displays a message based on their stored age.
 
-### Part 4: 
+This should display:
+
+ - `deny rental` if the customer is under 18
+ - `approve rental` if the customer is 18 or over
+
+Test your code with different values, but set the age back to `23` before submission.
+
+---
+
+**2. ii**
+
+*If you are working in CodeSpaces work in file **`4b_part2_ii.py`***
+
+The bike rental company have three sizes of bike they hire out to customers
+
+**`S`** for customers smaller than 140cm
+**`M`** for customers between 140cm and 160cm inclusive
+**`L`** for customers larger than 160cm
+
+Start your file by copying in the code section that sets up the three customer variables.
+
+Write code that displays the message: 
+
+```
+finding size
+```
+
+Then write an `if`-`elif`-`else` block that displays the appropriate message from the below according to the stored height.
+
+ - **`rent S bike`** 
+ - **`rent M bike`**
+ - **`rent L bike`**
+
+Test your code with different values, but set the height back to `155` before submission.
+
+---
+
+### Part 3: Dictionaries
+
+**3. i**
+
+*If you are working in CodeSpaces work in file **`4b_part3_i.py`***
+
+Start with the following lines of code:
+
+```python
+customer_data = []
+```
+
+Now add code lines to:
+
+ - create an empty Python dictionary called: `customer`
+ - store the following customer data into the dictionary:
+ 
+   key `fullname`, value `B Wiggins`
+   key `age`, value `45`
+   key `height_cm`, value `190`
+
+ - add the dictionary you created into the `customer_data` list
+ - print the list to screen
+
+---
+
+**3. ii**
+
+*If you are working in CodeSpaces work in file **`4b_part3_ii.py`***
+
+The bike rental company store the level of stock in a python dictionary like the one below:
+
+```python
+stock_levels = { "S": 10, "M": 23, "L": 17 }
+```
+
+a) Starting with this line that defines the dictionary, write Python code that loops over the entries to produce a stock report in the following format:
+
+```
+number of bikes in stock
+S 10
+M 23
+L 17
+```
+
+b) Edit your code so that it can also add the number of each type of the three bikes and display a final line:
+
+```
+total 50
+```
+
+---
+
+### Submitting your work
 
 Run the following lines in the terminal to stage, commit and push your code back to your GitHub repository:
 
 ```
 git add .
-git commit -m "completed workshop 3b"
+git commit -m "completed 4b"
 git push
 ```
 
